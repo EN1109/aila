@@ -1,0 +1,6 @@
+langgraph
+langchain-openai
+openai
+langchain-community
+streamlit
+pydantic
